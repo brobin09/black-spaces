@@ -1,0 +1,218 @@
+{
+  "title": "Black Southern Spaces",
+  "subtitle": "A Regional Container for Source-Centered Black Urban History Archives",
+  "regionView": {
+    "center": [34.25, -79.9],
+    "zoom": 6
+  },
+  "states": [
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "bounds": [[33.8, -84.3], [36.6, -75.4]],
+      "center": [35.55, -79.6],
+      "zoom": 7,
+      "summary": "Four interconnected Piedmont and Sandhills archives spanning 1879–1965, anchored by historic Black corridors, newspapers, and HBCUs from Charlotte to Durham.",
+      "polygon": [
+        [36.55,-81.68],[36.55,-75.87],[35.80,-75.55],[35.22,-75.53],[34.70,-76.50],
+        [33.85,-78.55],[34.80,-79.68],[34.82,-80.78],[35.15,-81.05],[35.20,-82.22],
+        [35.00,-83.10],[35.00,-84.32],[35.55,-83.95],[36.12,-82.42],[36.55,-81.68]
+      ]
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "bounds": [[30.4, -85.6], [35.0, -80.8]],
+      "center": [32.7, -82.9],
+      "zoom": 7,
+      "summary": "Coastal Lowcountry and historic port-city archive beginning with Black Savannah (1910–1954), ready to expand across Atlanta, Macon, Augusta, and Albany.",
+      "polygon": [
+        [34.99,-85.60],[34.99,-83.11],[34.48,-82.85],[33.90,-82.45],[33.48,-81.96],
+        [32.08,-80.85],[30.72,-81.45],[30.36,-82.05],[30.70,-84.86],[31.00,-85.00],
+        [32.45,-85.00],[32.87,-85.18],[34.99,-85.60]
+      ]
+    }
+  ],
+  "cities": [
+    {
+      "id": "durham",
+      "name": "Black Durham",
+      "city": "Durham",
+      "state": "NC",
+      "stateName": "North Carolina",
+      "lat": 35.994,
+      "lng": -78.8986,
+      "years": "1919–1965",
+      "hbcu": "North Carolina Central University",
+      "palette": {
+        "primary": "#78364A",
+        "accent": "#E7B4C1",
+        "dark": "#121112",
+        "label": "NCCU Maroon & Rose"
+      },
+      "tagline": "Hayti, Black Wall Street, eight Hill's city directories, The Carolina Times, and FSA/OWI photographs.",
+      "corridors": "Fayetteville Street · W. Parrish Street · East Pettigrew · Bragtown & Walltown",
+      "press": "The Carolina Times (1937–1977)",
+      "highlights": [
+        "8 city directories (1919–20 to 1965)",
+        "760 institution files & 1970 census atlas",
+        "Behind the Veil oral histories & 3D Hayti freeway"
+      ],
+      "baseUrl": "https://brobin09.github.io/black-durham/",
+      "links": [
+        {"label": "Exhibition Home", "path": "index.html"},
+        {"label": "Block Map", "path": "map.html"},
+        {"label": "Street Walks", "path": "hayti-corridor.html"},
+        {"label": "Institutions", "path": "institutions.html"},
+        {"label": "Voices", "path": "voices.html"},
+        {"label": "Census", "path": "census.html"},
+        {"label": "3D Terrain", "path": "terrain.html"},
+        {"label": "Notebook", "path": "notebook.html"}
+      ]
+    },
+    {
+      "id": "savannah",
+      "name": "Black Savannah",
+      "city": "Savannah",
+      "state": "GA",
+      "stateName": "Georgia",
+      "lat": 32.0809,
+      "lng": -81.0912,
+      "years": "1910–1954",
+      "hbcu": "Savannah State University (Georgia State Industrial College)",
+      "palette": {
+        "primary": "#0E336A",
+        "accent": "#BD460C",
+        "dark": "#0B1424",
+        "label": "Savannah State Reflex Blue & Burnt Orange"
+      },
+      "tagline": "West Broad Street, Cuyler-Brownsville, Beach Institute, seven city directories, and The Savannah Tribune.",
+      "corridors": "West Broad Street (458–469 block) · Cuyler-Brownsville · Price & Habersham · Thunderbolt",
+      "press": "The Savannah Tribune (1875–1943)",
+      "highlights": [
+        "5 mapped directory editions (1918–1942) + 1910 West Broad walk",
+        "350 institution files & 29-person officer network",
+        "1938–1949 Green Book entries & 3D terrain with jazz"
+      ],
+      "baseUrl": "https://brobin09.github.io/black-savannah/",
+      "links": [
+        {"label": "Exhibition Home", "path": "index.html"},
+        {"label": "Block Map", "path": "map-1918.html"},
+        {"label": "West Broad 1910", "path": "west-broad-1910.html"},
+        {"label": "Institutions", "path": "institutions.html"},
+        {"label": "Neighborhoods", "path": "neighborhoods.html"},
+        {"label": "By the Numbers", "path": "data.html"},
+        {"label": "3D Terrain", "path": "terrain.html"},
+        {"label": "Notebook", "path": "notebook.html"}
+      ]
+    },
+    {
+      "id": "charlotte",
+      "name": "Black Charlotte",
+      "city": "Charlotte",
+      "state": "NC",
+      "stateName": "North Carolina",
+      "lat": 35.2271,
+      "lng": -80.8431,
+      "years": "1925–1945",
+      "hbcu": "Johnson C. Smith University",
+      "palette": {
+        "primary": "#002D56",
+        "accent": "#FFB81C",
+        "dark": "#001A33",
+        "label": "JCSU Navy & Gold"
+      },
+      "tagline": "Brooklyn (Second Ward), West End, six Charlotte city directories, Green Book addresses, and urban renewal.",
+      "corridors": "Second Ward (Brooklyn) · West End · Beatties Ford Road · Biddleville",
+      "press": "Charlotte Black Press & Green Book",
+      "highlights": [
+        "6 city directories (1925, 1930, 1932, 1939, 1940, 1945)",
+        "Block map, West End atlas, census & renewal",
+        "Voices, institution files & 3D terrain"
+      ],
+      "baseUrl": "https://brobin09.github.io/black-charlotte/",
+      "links": [
+        {"label": "Exhibition Home", "path": "index.html"},
+        {"label": "Block Map", "path": "map.html"},
+        {"label": "Street Walks", "path": "streets.html"},
+        {"label": "Institutions", "path": "institutions.html"},
+        {"label": "Green Book", "path": "greenbook.html"},
+        {"label": "Census", "path": "census.html"},
+        {"label": "3D Terrain", "path": "terrain.html"},
+        {"label": "Notebook", "path": "notebook.html"}
+      ]
+    },
+    {
+      "id": "greensboro",
+      "name": "Black Greensboro",
+      "city": "Greensboro",
+      "state": "NC",
+      "stateName": "North Carolina",
+      "lat": 36.0726,
+      "lng": -79.792,
+      "years": "1879–1952",
+      "hbcu": "North Carolina A&T State University & Bennett College",
+      "palette": {
+        "primary": "#004684",
+        "accent": "#FDB927",
+        "dark": "#0B1D33",
+        "label": "NC A&T Blue & Gold"
+      },
+      "tagline": "East Market Street, Warnersville, Greensboro directories, The Future Outlook, and the 1919 Sanborn key map.",
+      "corridors": "East Market Street · Warnersville · Asheboro Street · Benbow Road",
+      "press": "The Future Outlook (Library of Congress)",
+      "highlights": [
+        "73-year archival span (1879–1952)",
+        "1919 Sanborn key map & census tables",
+        "Green Book listings, institution files & then-and-now"
+      ],
+      "baseUrl": "https://brobin09.github.io/black-greensboro/",
+      "links": [
+        {"label": "Exhibition Home", "path": "index.html"},
+        {"label": "Block Map", "path": "map.html"},
+        {"label": "Streets", "path": "streets.html"},
+        {"label": "Institutions", "path": "institutions.html"},
+        {"label": "Newspaper", "path": "newspaper.html"},
+        {"label": "Green Book", "path": "greenbook.html"},
+        {"label": "Census", "path": "census.html"},
+        {"label": "Then & Now", "path": "then-now.html"}
+      ]
+    },
+    {
+      "id": "fayetteville",
+      "name": "Black Fayetteville",
+      "city": "Fayetteville",
+      "state": "NC",
+      "stateName": "North Carolina",
+      "lat": 35.0527,
+      "lng": -78.8784,
+      "years": "1924–1954",
+      "hbcu": "Fayetteville State University",
+      "palette": {
+        "primary": "#002D72",
+        "accent": "#0052AD",
+        "dark": "#081C3E",
+        "label": "Fayetteville State Royal Blue"
+      },
+      "tagline": "Ten city directories (34,217 listings), TIGER/Line corridor maps, and 242 issues of the Fayetteville State student newspaper.",
+      "corridors": "Murchison Road · Gillespie Street · Person Street · Seabrook & Moore",
+      "press": "Fayetteville State Student Newspaper (1946–2013)",
+      "highlights": [
+        "10 city directories (1924–1954), 34,217 listings",
+        "242 FSU newspaper issues (2,057 OCR pages)",
+        "Street walks, Green Book, 3D elevation & notebook"
+      ],
+      "baseUrl": "https://brobin09.github.io/black-fayetteville/",
+      "links": [
+        {"label": "Exhibition Home", "path": "index.html"},
+        {"label": "Corridor Map", "path": "map.html"},
+        {"label": "Street Walks", "path": "street-walks.html"},
+        {"label": "Institutions", "path": "institutions.html"},
+        {"label": "FSU Press", "path": "press.html"},
+        {"label": "Green Book", "path": "greenbook.html"},
+        {"label": "3D Terrain", "path": "terrain.html"},
+        {"label": "Notebook", "path": "notebook.html"}
+      ]
+    }
+  ]
+}
