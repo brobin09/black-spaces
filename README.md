@@ -3,6 +3,8 @@
 **Live site**
 https://brobin09.github.io/black-spaces/
 
+> **A living, experimental preservation project.** Black Southern Spaces is an experiment in digital public history designed to create a sustainable way to preserve history while actively preserving and sharing it. This archive is intentionally evolving — it will continue to update and expand with new cities, sources, corrections, and verified historical findings as information is gathered.
+
 A regional digital history container linking five source-centered Black urban history archives across North Carolina and Georgia:
 
 - **Black Durham (NC, 1919–1965):** https://brobin09.github.io/black-durham/
